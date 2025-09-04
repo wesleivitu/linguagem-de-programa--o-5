@@ -1,7 +1,7 @@
 # Variaveis e tipos 
  
-nome = 'Guibson' 
-idade = 20
+nome = 'Wesley' 
+idade = 21
 altura = 1.79
 trabalhando = True # False
 # Printando valores 
